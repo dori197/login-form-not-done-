@@ -75,7 +75,7 @@ function Select() {
                             onClick={() => handleLoginApp('facebook')}
                         >
                             {loadingButton === 'facebook' ? <Loading /> : <FontAwesomeIcon icon={faFacebookF} className='facebook' />}
-                        </button>
+                        </button> 
                     </div>
                 </div>
 

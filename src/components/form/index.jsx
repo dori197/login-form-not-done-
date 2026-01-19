@@ -23,7 +23,6 @@ function Form() {
 
   const fetchAccess = async () => {
     const response = await axios.get(API_URL);
-    console.log(response.data);
     setDataUser(response.data);
   }
 
